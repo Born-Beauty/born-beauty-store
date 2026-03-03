@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/born-beauty-store/static/css/main.e6c13ad2.css",
+    "main.js": "/born-beauty-store/static/js/main.ea0d0596.js",
+    "static/js/488.6591b36e.chunk.js": "/born-beauty-store/static/js/488.6591b36e.chunk.js",
+    "index.html": "/born-beauty-store/index.html",
+    "main.e6c13ad2.css.map": "/born-beauty-store/static/css/main.e6c13ad2.css.map",
+    "main.ea0d0596.js.map": "/born-beauty-store/static/js/main.ea0d0596.js.map",
+    "488.6591b36e.chunk.js.map": "/born-beauty-store/static/js/488.6591b36e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.ea0d0596.js"
+  ]
+}
